@@ -21,7 +21,7 @@
 I design and build **high-performance, scalable systems** across web and mobile platforms.  
 My focus is on **clean architecture, system reliability, and real-world scalability**.
 
-- 🏦 Building: **Core Banking Management System**
+- 🏦 Building: **AI Distributed Microservice Banking System**
 - ⚙️ Exploring: **DevOps, Cloud-Native Systems, Distributed Architecture**
 - 🧩 Architecture Focus: **Event-Driven Systems & Microservices**
 - 🔐 Strong interest in **security, data integrity, and system resilience**
