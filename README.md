@@ -18,7 +18,7 @@
 ---
 
 ## 🧠 Engineering Profile
-I design and build **high-performance, scalable systems** across web and mobile platforms.  
+I design and build **high-performance, scalable systems** across web platforms.  
 My focus is on **clean architecture, system reliability, and real-world scalability**.
 
 - 🏦 Building: **AI Distributed Microservice Banking System**
